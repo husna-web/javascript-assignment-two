@@ -1,0 +1,50 @@
+*{
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-image: url(https://storage.ko-fi.com/cdn/useruploads/display/135b45c1-d9d3-47a0-85fc-c83a279ae49f_ezgif-5-1c87cc2af5.gif);
+}
+h1{
+    text-align: center;
+    margin-top: 10px;
+
+}
+button{
+    width: 50px;
+    background-color: brown;
+    height: 50px;
+    border: none;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    /* margin: 20px auto; */
+    align-items: center;
+    border-radius: 50%;
+    margin: 20px;
+}
+
+#output{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTh3p-mus0AVptiebMunEwq1PTAo7J3GGRhTQ&s);
+background-position: center;
+background-size: cover;
+background-repeat: no-repeat;
+border-style:dotted;
+border-width: 10px;
+border: 10px solid #9b0707;
+width: 900px;
+height: 500px;
+}
+.container{
+    display: flex;
+    /* flex-direction: column; */
+    align-items: center;
+    justify-content: center;
+}
